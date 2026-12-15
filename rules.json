@@ -1,0 +1,233 @@
+{
+ "updated": "2026-12-15",
+ "cats": [
+  "Formation",
+  "Activities",
+  "Labour",
+  "Tax",
+  "Municipal",
+  "Ongoing"
+ ],
+ "items": [
+  {
+   "d": "2027-02-14",
+   "cat": "Labour",
+   "t": "Project management roles must be 70% Saudi",
+   "s": "Applies at entity level to private establishments with 3 or more workers in the targeted project management professions.",
+   "act": "List project managers and coordinators by Qiwa job title and plan Saudi hires now.",
+   "calc": "saud",
+   "src": "https://www.hrsd.gov.sa/en/media-center/news/%D8%B1%D9%81%D8%B9-%D9%86%D8%B3%D8%A8-%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D9%85%D9%87%D9%86-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9",
+   "sn": "MHRSD"
+  },
+  {
+   "d": "2027-02-01",
+   "cat": "Tax",
+   "t": "E-invoicing Wave 25: integrate with Fatoora",
+   "s": "Taxpayers with taxable turnover above SAR 187,500 in any year from 2022 to 2025 must comply with Phase 2 e-invoicing.",
+   "act": "Check turnover, pick a Phase 2 compliant invoicing system and complete onboarding before the date.",
+   "calc": "vat",
+   "src": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
+   "sn": "ZATCA"
+  },
+  {
+   "d": "2027-01-01",
+   "cat": "Tax",
+   "t": "Domestic minimum top-up tax for large groups",
+   "s": "ZATCA will apply a domestic minimum top-up tax to multinational groups with annual revenue of EUR 750 million or more.",
+   "act": "Relevant only to subsidiaries of large multinational groups.",
+   "calc": "",
+   "src": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Domestic-Minimum-Top-Up-Tax-on-MNEs.aspx",
+   "sn": "ZATCA"
+  },
+  {
+   "d": "2026-12-31",
+   "cat": "Tax",
+   "t": "ZATCA fines waiver ends",
+   "s": "Fines can be cancelled if all outstanding returns due before 30 June 2026 are filed and the tax paid, or put on an instalment plan, by 31 December 2026.",
+   "act": "Contact clients with old unfiled returns this week.",
+   "calc": "",
+   "src": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Cancellation-of-fines-Dec-2026.aspx",
+   "sn": "ZATCA"
+  },
+  {
+   "d": "2026-11-18",
+   "cat": "Labour",
+   "t": "Gym and sports centre jobs localised",
+   "s": "12 professions in men's and women's gyms and sports centres, including sports coach, are localised for establishments with 4 or more workers.",
+   "act": "Gym clients: check coaches and supervisors against the procedural guide.",
+   "calc": "saud",
+   "src": "https://www.hrsd.gov.sa/en/media-center/news/توطين-المهن-في-المراكز-والصالات-الرياضية-بالقطاع-الخاص",
+   "sn": "MHRSD"
+  },
+  {
+   "d": "2026-10-27",
+   "cat": "Labour",
+   "t": "Accounting Saudization: second yearly step",
+   "s": "Accounting Saudization rises each 27 October over five years, from 40% in 2025 up to 70%, for establishments with 5 or more accounting workers.",
+   "act": "Check the procedural manual for this year's rate and covered titles.",
+   "calc": "saud",
+   "src": "https://www.hrsd.gov.sa/sites/default/files/2025-03/Procedural%20Manual%20for%20the%20Saudization%20Resolution%20of%20Accounting%20Professions_1.pdf",
+   "sn": "MHRSD"
+  },
+  {
+   "d": "2026-06-30",
+   "cat": "Labour",
+   "t": "Engineering professions 30% Saudi",
+   "s": "30% Saudization in 46 engineering professions for establishments with 5 or more workers in them; the minimum wage for counting a Saudi engineer rises to SAR 8,000.",
+   "act": "Check engineers' titles and wages.",
+   "calc": "saud",
+   "src": "https://www.hrsd.gov.sa/en/media-center/news/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%B1%D9%81%D8%B9-%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9",
+   "sn": "MHRSD"
+  },
+  {
+   "d": "2026-05-31",
+   "cat": "Labour",
+   "t": "Procurement professions must be 70% Saudi",
+   "s": "12 procurement professions, including procurement manager, contracts manager and warehouse keeper, for establishments with 3 or more workers in them.",
+   "act": "Check buyers, storekeepers and logistics staff.",
+   "calc": "saud",
+   "src": "https://www.hrsd.gov.sa/en/media-center/news/%D8%B1%D9%81%D8%B9-%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D9%87%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A%D8%A7%D8%AA",
+   "sn": "MHRSD"
+  },
+  {
+   "d": "2026-04-22",
+   "cat": "Labour",
+   "t": "Tourism sector professions localised",
+   "s": "First phase of Saudization of 28 tourism professions, with the Ministry of Tourism; some at 100%, others at 70%.",
+   "act": "Hotel and travel clients: check titles against the guide.",
+   "calc": "saud",
+   "src": "https://www.hrsd.gov.sa/en/media-center/news/%D8%AA%D8%B9%D9%84%D9%86-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%B9%D9%86-%D8%A8%D8%AF%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9",
+   "sn": "MHRSD"
+  },
+  {
+   "d": "2026-04-19",
+   "cat": "Labour",
+   "t": "Sales and marketing roles must be 60% Saudi",
+   "s": "60% Saudization in sales and in marketing professions after the grace period ended.",
+   "act": "Sales-heavy clients: plan Saudi hires and check minimum wages for marketing roles.",
+   "calc": "saud",
+   "src": "https://www.hrsd.gov.sa/id/node/5580563",
+   "sn": "MHRSD"
+  },
+  {
+   "d": "2026-04-15",
+   "cat": "Labour",
+   "t": "Nitaqat counts only Qiwa-documented contracts",
+   "s": "Saudization rates under Nitaqat are now calculated from employment contracts documented electronically on Qiwa.",
+   "act": "Document every contract on Qiwa, Saudi and expat.",
+   "calc": "saud",
+   "src": "https://www.hrsd.gov.sa/en/media-center/news/%D8%AA%D9%88%D8%AB%D9%8A%D9%82-%D8%B9%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D9%8B",
+   "sn": "MHRSD"
+  },
+  {
+   "d": "2026-04-05",
+   "cat": "Labour",
+   "t": "69 more admin support roles 100% Saudi",
+   "s": "Secretarial, clerical, translation, data entry and administrative support titles added to the list of jobs that must be 100% Saudi.",
+   "act": "No expat may remain in these job titles: update Qiwa titles or replace.",
+   "calc": "saud",
+   "src": "https://www.hrsd.gov.sa/en/media-center/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AA%D9%8F%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%86%D8%AF%D8%A9-%D8%A8%D8%A5%D8%B6%D8%A7%D9%81%D8%A9",
+   "sn": "MHRSD"
+  },
+  {
+   "d": "2025-07-27",
+   "cat": "Labour",
+   "t": "Technical engineering professions 30% Saudi",
+   "s": "Applies to establishments with 5 or more workers in technical engineering professions; a Saudi counts from a wage of SAR 5,000.",
+   "act": "Count all technical engineering staff together.",
+   "calc": "saud",
+   "src": "https://www.hrsd.gov.sa/en/media-center/news/%D8%A8%D8%AF%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D9%81%D8%B9-%D9%86%D8%B3%D8%A8-%D8%A7%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86",
+   "sn": "MHRSD"
+  },
+  {
+   "d": "2025-04-03",
+   "cat": "Ongoing",
+   "t": "CR renewal replaced by annual confirmation",
+   "s": "Commercial registrations no longer expire. Owners confirm CR data online every year, one year from the registration date.",
+   "act": "Track each client's confirmation date on business.sa.",
+   "calc": "cr",
+   "src": "https://mc.gov.sa/en/mediacenter/News/Pages/06-07-25-03.aspx",
+   "sn": "Ministry of Commerce"
+  }
+ ],
+ "fees": [
+  [
+   "Investment registration annual update",
+   "MISA",
+   "Fee set by MISA when the update is approved",
+   "https://misa.gov.sa/app/uploads/2026/09/Investor-Guide_13-03-en.pdf"
+  ],
+  [
+   "Chamber of Commerce",
+   "Ministry of Commerce",
+   "Free for the first 3 years after CR registration",
+   "https://mc.gov.sa:443/en/mediacenter/News/Pages/01-12-20-01.aspx"
+  ],
+  [
+   "Balady commercial licence",
+   "Ministry of Municipalities and Housing",
+   "Varies by area, place type, sign and activity",
+   "https://www.balady.gov.sa/en/services/information-fee-calculator"
+  ],
+  [
+   "Expat levy (financial equivalent)",
+   "MHRSD",
+   "SAR 800/month if expats exceed Saudis; SAR 700/month if not",
+   "https://www.hrsd.gov.sa/sites/default/files/2021-11/07032022.pdf"
+  ],
+  [
+   "Work licence",
+   "MHRSD",
+   "SAR 100 per expat",
+   "https://www.hrsd.gov.sa/sites/default/files/2021-11/07032022.pdf"
+  ],
+  [
+   "Exit and re-entry visa",
+   "Ministry of Interior",
+   "SAR 200 service cost",
+   "https://www.my.gov.sa/wps/portal/snp/servicesDirectory/servicedetails/9143/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zivQIsTAwdDQz9LQwNzQwCnS0tXPwMvYwN3A30g1Pz9L30o_ArAppiVOTr7JuuH1WQWJKhm5mXlq8fYWloYqxfkO0eDgDvdNjB/"
+  ],
+  [
+   "GOSI pension (legacy)",
+   "GOSI",
+   "9% employer + 9% employee",
+   "https://www.gosi.gov.sa/GOSIOnline/Terminology&locale=en_US"
+  ],
+  [
+   "GOSI occupational hazards",
+   "GOSI",
+   "2% employer, Saudi and non-Saudi",
+   "https://www.gosi.gov.sa/GOSIOnline/Terminology&locale=en_US"
+  ],
+  [
+   "SANED unemployment",
+   "GOSI",
+   "0.75% employer + 0.75% employee",
+   "https://www.gosi.gov.sa/GOSIOnline/news106en&locale=en_US"
+  ],
+  [
+   "Trademark registration",
+   "SAIP",
+   "SAR 1,000 application + 500 publication + 5,000 registration",
+   "https://www.saip.gov.sa/en/services/trademarks/trademark-registration"
+  ],
+  [
+   "Trademark search",
+   "SAIP",
+   "SAR 1,000",
+   "https://www.saip.gov.sa/en/services/trademarks/%20trademark-%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%B9%D9%84%D8%A7%D9%85%D8%A9-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9"
+  ],
+  [
+   "Trademark renewal",
+   "SAIP",
+   "SAR 5,500 in last year of protection + SAR 1,000 publication",
+   "https://www.saip.gov.sa/en/services/trademarks/trademark-renewal"
+  ],
+  [
+   "VAT",
+   "ZATCA",
+   "15%; registration mandatory above SAR 375,000",
+   "https://zatca.gov.sa/"
+  ]
+ ]
+}
