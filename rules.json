@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "cats": [
     "Formation",
     "Activities",
@@ -87,6 +87,16 @@
       "act": "Hotel and travel clients: check phase 2 titles and rates in the MHRSD procedural guide and plan Saudi hires before 3 January 2027.",
       "calc": "saud",
       "src": "https://www.hrsd.gov.sa/en/media-center/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%AA%D9%8F%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AA%D9%88%D8%B7%D9%8A%D9%86-41-%D9%85%D9%87%D9%86%D9%87-%D9%81%D9%8A",
+      "sn": "MHRSD"
+    },
+    {
+      "d": "2026-12-31",
+      "cat": "Labour",
+      "t": "Work permit status correction grace period ends",
+      "s": "MHRSD extended to 31 December 2026 the grace period for expat workers whose work permits expired more than 12 months ago, or who have had no work permit issued for more than 6 months after joining their establishment (announced 8 July 2026). After the deadline the statutory procedures apply.",
+      "act": "Check every client's expat staff on Qiwa for long-expired or never-issued work permits and renew or issue them before 31 December 2026.",
+      "calc": "levy",
+      "src": "https://www.hrsd.gov.sa/en/media-center/news/%D8%AA%D9%85%D8%AF%D8%AF-%D9%85%D9%87%D9%84%D8%A9-%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%B1%D8%AE%D8%B5-%D8%A7%D9%84%D8%B9%D9%85%D9%84",
       "sn": "MHRSD"
     },
     {
