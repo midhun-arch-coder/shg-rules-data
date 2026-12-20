@@ -10,6 +10,16 @@
   ],
   "items": [
     {
+      "d": "2027-06-17",
+      "cat": "Labour",
+      "t": "16 transport and logistics professions localised",
+      "s": "MHRSD and the Ministry of Transport and Logistics Services announced on 17 December 2026 Saudization of 16 transport and logistics professions at rates from 20% to 70% (e.g. port managers 50%, shipping agent 35%, marine and port roles 30%, tow-truck drivers 20%), effective 17 June 2027 after a six-month grace period. Private school bus drivers phase in at 35% from 17 June 2027, 55% from 18 June 2028 and 70% from 17 June 2029.",
+      "act": "Port, shipping, logistics, towing and school transport clients: map staff by Qiwa job title against the procedural guide and plan Saudi hires before 17 June 2027.",
+      "calc": "saud",
+      "src": "https://www.hrsd.gov.sa/media-center/news/%D8%AA%D9%88%D8%B7%D9%8A%D9%86-16-%D9%85%D9%87%D9%86%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D9%88%D8%AC%D8%B3%D8%AA%D9%8A%D8%A9",
+      "sn": "MHRSD"
+    },
+    {
       "d": "2027-05-23",
       "cat": "Labour",
       "t": "17 finance professions must be 50% Saudi",
@@ -50,6 +60,16 @@
       "sn": "ZATCA"
     },
     {
+      "d": "2027-01-03",
+      "cat": "Labour",
+      "t": "Tourism Saudization: phase 2 starts",
+      "s": "The second of three phases of the decision localising 41 leadership and specialised tourism professions in private establishments starts on 3 January 2027; the final phase follows on 2 January 2028. Rates are set in the procedural guide.",
+      "act": "Hotel and travel clients: check phase 2 titles and rates in the MHRSD procedural guide and plan Saudi hires before 3 January 2027.",
+      "calc": "saud",
+      "src": "https://www.hrsd.gov.sa/en/media-center/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%AA%D9%8F%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AA%D9%88%D8%B7%D9%8A%D9%86-41-%D9%85%D9%87%D9%86%D9%87-%D9%81%D9%8A",
+      "sn": "MHRSD"
+    },
+    {
       "d": "2027-01-01",
       "cat": "Tax",
       "t": "Domestic minimum top-up tax for large groups",
@@ -58,6 +78,16 @@
       "calc": "",
       "src": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Domestic-Minimum-Top-Up-Tax-on-MNEs.aspx",
       "sn": "ZATCA"
+    },
+    {
+      "d": "2027-01-01",
+      "cat": "Municipal",
+      "t": "Riyadh infrastructure contractors need technical accreditation",
+      "s": "From 1 January 2027, firms carrying out infrastructure projects in the Riyadh Region must hold mandatory technical accreditation from the Riyadh Infrastructure Projects Center (announced 16 December 2026).",
+      "act": "Contractor clients working on Riyadh infrastructure projects: apply for the Center's technical accreditation before 1 January 2027.",
+      "calc": "",
+      "src": "https://www.spa.gov.sa/N2755905",
+      "sn": "Riyadh Infrastructure Projects Center (via SPA)"
     },
     {
       "d": "2026-12-31",
@@ -77,16 +107,6 @@
       "act": "Clients with unpaid MHRSD fines: review the controls and apply on Etimad before 31 December 2026.",
       "calc": "",
       "src": "https://www.hrsd.gov.sa/media-center/news/%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%AA%D9%8F%D8%AA%D9%8A%D8%AD-%D8%AA%D9%82%D8%B3%D9%8A%D8%B7-%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
-      "sn": "MHRSD"
-    },
-    {
-      "d": "2027-01-03",
-      "cat": "Labour",
-      "t": "Tourism Saudization: phase 2 starts",
-      "s": "The second of three phases of the decision localising 41 leadership and specialised tourism professions in private establishments starts on 3 January 2027; the final phase follows on 2 January 2028. Rates are set in the procedural guide.",
-      "act": "Hotel and travel clients: check phase 2 titles and rates in the MHRSD procedural guide and plan Saudi hires before 3 January 2027.",
-      "calc": "saud",
-      "src": "https://www.hrsd.gov.sa/en/media-center/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%AA%D9%8F%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AA%D9%88%D8%B7%D9%8A%D9%86-41-%D9%85%D9%87%D9%86%D9%87-%D9%81%D9%8A",
       "sn": "MHRSD"
     },
     {
