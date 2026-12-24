@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "cats": [
     "Formation",
     "Activities",
@@ -178,6 +178,16 @@
       "calc": "",
       "src": "https://momah.gov.sa/ar/news/wzart-albldyat-walaskan-30",
       "sn": "Ministry of Municipalities and Housing"
+    },
+    {
+      "d": "2026-12-23",
+      "cat": "Formation",
+      "t": "New unified company contract template on the Business Platform",
+      "s": "The Ministry of Commerce introduced a unified articles of association template on 23 December 2026 that lets partners and shareholders draft and arrange their own clauses and amend mandatory provisions within the limits of the Companies Law. The previous template stays available, and existing companies need take no action.",
+      "act": "New formations: consider the flexible template on business.sa when clients need custom clauses (share transfer, management, profit split); existing companies need not change anything.",
+      "calc": "form",
+      "src": "https://www.spa.gov.sa/en/N2763050",
+      "sn": "Ministry of Commerce (via Saudi Press Agency)"
     },
     {
       "d": "2026-12-17",
