@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "cats": [
     "Formation",
     "Activities",
@@ -168,6 +168,16 @@
       "calc": "levy",
       "src": "https://www.hrsd.gov.sa/en/media-center/news/%D8%AA%D9%85%D8%AF%D8%AF-%D9%85%D9%87%D9%84%D8%A9-%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%B1%D8%AE%D8%B5-%D8%A7%D9%84%D8%B9%D9%85%D9%84",
       "sn": "MHRSD"
+    },
+    {
+      "d": "2026-12-31",
+      "cat": "Municipal",
+      "t": "Jeddah municipal fines can be paid in instalments",
+      "s": "Jeddah Municipality announced on 21 December 2026 that private and non-profit establishments can pay fines recorded on the national violations platform (Efaa) in instalments, under Council of Ministers decision No. 105 and Ministry of Finance rules. Applications close on Thursday 31 December 2026.",
+      "act": "Jeddah clients with unpaid municipal fines: apply on Etimad (Debt management > Instalment requests for violations) before 31 December 2026.",
+      "calc": "",
+      "src": "https://www.spa.gov.sa/N2761673",
+      "sn": "Jeddah Municipality (via Saudi Press Agency)"
     },
     {
       "d": "2026-12-31",
