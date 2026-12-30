@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "cats": [
     "Formation",
     "Activities",
@@ -9,6 +9,26 @@
     "Ongoing"
   ],
   "items": [
+    {
+      "d": "2027-01-01",
+      "cat": "Municipal",
+      "t": "Riyadh white land fee zones extended: invoices from 1 January 2027",
+      "s": "The Ministry of Municipalities and Housing added new Riyadh zones (over 21 million square metres of residential, commercial and mixed land) to the white land fee on 23 November 2026. Registration of newly covered land was due by 3 December 2026 and fee invoices are issued on 1 January 2027.",
+      "act": "Clients owning undeveloped land in Riyadh: check the white lands interactive map for the new zones and budget for the invoice issued from 1 January 2027.",
+      "calc": "",
+      "src": "https://momah.gov.sa/ar/news/wzart-albldyat-walaskan-tln-4",
+      "sn": "Ministry of Municipalities and Housing"
+    },
+    {
+      "d": "2026-08-09",
+      "cat": "Municipal",
+      "t": "Municipal contractor qualification on Baladi Aamal, grace until June 2027",
+      "s": "The Ministry of Municipalities and Housing launched a qualification and accreditation service for contractors and service providers doing municipal works on the Baladi Aamal platform (announced 9 August 2026), with a corrective grace period until June 2027.",
+      "act": "Contractor clients bidding for municipal works: start qualification on Baladi Aamal (CR and other documents) well before June 2027.",
+      "calc": "",
+      "src": "https://www.spa.gov.sa/N2650127",
+      "sn": "Ministry of Municipalities and Housing (via SPA)"
+    },
     {
       "d": "2027-06-17",
       "cat": "Labour",
@@ -78,6 +98,16 @@
       "calc": "saud",
       "src": "https://www.hrsd.gov.sa/en/media-center/news/%D8%B1%D9%81%D8%B9-%D9%86%D8%B3%D8%A8-%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D9%85%D9%87%D9%86-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9",
       "sn": "MHRSD"
+    },
+    {
+      "d": "2027-02-01",
+      "cat": "Municipal",
+      "t": "Licensed group housing required for workers",
+      "s": "The National Program for Developing Collective Housing for Individuals announced on 29 October 2026 that establishments with fewer than 250 targeted workers must house them in licensed group accommodation; the final enforcement phase starts on 1 February 2027 and the time until then is a corrective grace period.",
+      "act": "Clients housing workers: either license the building as group accommodation on Balady (health, technical and safety conditions) or contract with already-licensed housing units before 1 February 2027.",
+      "calc": "",
+      "src": "https://momah.gov.sa/ar/news/albrnamj-alwtny-lttwyr-alskn-1",
+      "sn": "Ministry of Municipalities and Housing"
     },
     {
       "d": "2027-02-01",
